@@ -75,3 +75,7 @@ python main.py --web;
 ### Bonus: Chạy KEY API cho weather
 ```bash
 $env:OPENWEATHER_API_KEY = "PASTE YOUR API KEY";
+
+python main.py --web
+```
+Sau đó mở http://127.0.0.1:5000. Không đặt API key thì chương trình dùng dữ liệu thời tiết mẫu trong `data/`.
