@@ -27,7 +27,7 @@ python -m pytest -q                                          # run the tests (pi
 ## How to run (Khaku version)
 ```bash
 cd "Khaku/ppl_assistant_refined Khaku ver"
-pip install -r requirements.txt flask
+pip install -r requirements.txt
 python main.py --web        # then open http://127.0.0.1:5000
 ```
 Optional live weather: set the `OPENWEATHER_API_KEY` environment variable before starting. Without it, sample data from `data/` is used.

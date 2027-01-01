@@ -27,7 +27,7 @@ python -m pytest -q                                          # chạy test (cầ
 ## Cách chạy (bản Khaku)
 ```bash
 cd "Khaku/ppl_assistant_refined Khaku ver"
-pip install -r requirements.txt flask
+pip install -r requirements.txt
 python main.py --web        # rồi mở http://127.0.0.1:5000
 ```
 Muốn lấy thời tiết thật: đặt biến môi trường `OPENWEATHER_API_KEY` trước khi chạy. Không đặt thì chương trình dùng dữ liệu mẫu trong `data/`.
